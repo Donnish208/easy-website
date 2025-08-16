@@ -1,0 +1,43 @@
+ Project Overview
+We are a welfare association seeking to digitize the process of recording member payments. The primary goal of this application is to enable administrators to record, view, and track payments made by members. Each payment should be linked to the individual's name, payment date, amount, and the staff member who received or recorded the payment.
+
+2. Objectives
+Accurately record individual payments with time stamps.
+
+Maintain a record of who collected or entered the payment.
+
+Allow for easy reporting and filtering (e.g., by date, individual).
+
+Improve accountability and transparency within the association.
+
+3. System Architecture Overview
+
+3.1 Technology Stack
+Frontend: HTML/CSS/JavaScript
+Backend: PHP
+
+Database: MySQL 
+
+Authentication: JWT or basic username/password
+
+
+3.2 Architecture Pattern
+
+Client-Server Model
+
+4. Functional Requirements
+4.1 User Roles
+Admin: Can add/view members, record payments, view reports.
+
+Cashier/Recorder: Can record payments.
+
+
+4.2 Core Features
+Feature	Description
+Member Management	Add/edit/remove member details (name, ID, contact).
+Payment Recording	Enter amount paid, date paid (auto or manual), payment receiver (auto filled).
+Payment History	View all past transactions, sorted by date, member, or amount.
+Search & Filter	Easily search by member name or filter by date range.
+Export Reports	Download payment history as PDF/CSV for accounting/audit purposes.
+Authentication	Secure login access for authorized users only.
+
